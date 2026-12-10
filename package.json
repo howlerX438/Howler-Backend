@@ -1,0 +1,12 @@
+{
+  "name": "howler-relay-server",
+  "version": "1.0.0",
+  "description": "Universal WebSocket Relay Server for HowlerAdmin & HowlerClient",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
